@@ -74,4 +74,11 @@
     <string name="this_note_is_linked">Αυτή η σημείωση έχει συνδεθει με ένα τοπικό αρχείο.</string>
     <string name="widget_config">Σας ευχαριστούμε που χρησιμοποιείτε το Fossify Notes.\nΓια περισσότερες εφαρμογές Fossify, παρακαλώ επισκεφτείτε το fossify.org.</string>
     <string name="allow_alarm_automatic_backups">Για να δημιουργήσετε αυτόματα αντίγραφα ασφαλείας των σημειώσεων σας, παρακαλώ δώστε άδεια στην εφαρμογή να επιτρέπεται η ρύθμιση ειδοποιήσεων.</string>
+    <string name="password_protect_note_deletion">Προστασία διαγραφής σημειώσεων με κωδικό</string>
+    <string name="uncheck_all_items">Αποεπιλογή όλων των στοιχείων</string>
+    <string name="use_for_this_checklist">Χρησιμοποιήστε το μόνο για αυτή τη λίστα ελέγχου</string>
+    <plurals name="num_checked_items">
+        <item quantity="one">%d επιλεγμένο στοιχείο</item>
+        <item quantity="other">%d επιλεγμένα στοιχεία</item>
+    </plurals>
 </resources>
