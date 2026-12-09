@@ -1479,9 +1479,13 @@ class MainActivity : SimpleActivity() {
 
     @SuppressLint("NewApi")
     private fun createShortcut() {
+        val note = mCurrentNote
+        ensureBackgroundThread { createShortcut(note) }
+    }
+
+    private fun createShortcut(note: Note) {
         val manager = getSystemService(ShortcutManager::class.java)
         if (manager.isRequestPinShortcutSupported) {
-            val note = mCurrentNote
             val drawable = AppCompatResources.getDrawable(this, R.drawable.shortcut_note)?.mutate()
             val appIconColor = baseConfig.appIconColor
             (drawable as LayerDrawable).findDrawableByLayerId(R.id.shortcut_plus_background)
@@ -1494,7 +1498,7 @@ class MainActivity : SimpleActivity() {
                 intent.flags or FLAG_ACTIVITY_NEW_TASK or FLAG_ACTIVITY_CLEAR_TASK or FLAG_ACTIVITY_NO_HISTORY
 
             val shortcut = ShortcutInfo.Builder(this, note.hashCode().toString())
-                .setShortLabel(mCurrentNote.title)
+                .setShortLabel(note.title)
                 .setIcon(Icon.createWithBitmap(drawable.convertToBitmap()))
                 .setIntent(intent)
                 .build()
