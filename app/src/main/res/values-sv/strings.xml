@@ -6,17 +6,17 @@
     <string name="no_title">Namnge din anteckning</string>
     <string name="title_taken">Det finns redan en anteckning med samma titel</string>
     <string name="open_note">Öppna anteckning</string>
-    <string name="delete_note">Ta bort</string>
+    <string name="delete_note">Ta bort anteckning</string>
     <string name="delete_note_prompt_message">Är du säker på att du vill ta bort anteckningen \"%s\"\?</string>
     <string name="pick_a_note">Välj en anteckning</string>
-    <string name="rename_note">Byt namn</string>
+    <string name="rename_note">Byt namn på anteckning</string>
     <string name="general_note">Allmän anteckning</string>
     <string name="create_new_note">Skapa en ny anteckning</string>
     <string name="add_to_note">Lägg till i anteckning</string>
     <string name="unsaved_changes_warning">Det finns några ändringar som inte har sparats. Vad vill du göra med dem\?</string>
     <string name="note_shown_widget">Anteckning som visas i widgeten:</string>
     <string name="show_note_title">Visa anteckningstitel</string>
-    <string name="new_note_type">Typ av anteckning:</string>
+    <string name="new_note_type">Typ av ny anteckning:</string>
     <string name="text_note">Textanteckning</string>
     <string name="lock_note">Lås</string>
     <string name="unlock_note">Lås upp</string>
@@ -29,18 +29,15 @@
     <string name="new_checklist">Ny checklista</string>
     <string name="cannot_load_over_internet">Appen kan inte läsa in filer på internet</string>
     <string name="open_file">Öppna fil</string>
-    <string name="export_as_file">Exportera</string>
+    <string name="export_as_file">Exportera som fil</string>
     <string name="file_too_large">Filen är för stor. Gränsen är 1 MB</string>
-    <string name="only_import_file_content">Importera bara innehållet i filen
-\n(anteckningen påverkas inte om filen ändras)</string>
-    <string name="update_file_at_note">Uppdatera själva filen när anteckningen uppdateras
-\n(anteckningen tas bort om filen tas bort eller sökvägen ändras)</string>
+    <string name="only_import_file_content">Importera bara innehållet i filen\n(anteckningen påverkas inte om filen ändras)</string>
+    <string name="update_file_at_note">Uppdatera själva filen när anteckningen uppdateras\n(anteckningen tas bort om filen tas bort eller sökvägen ändras)</string>
     <string name="delete_file_itself">Ta även bort filen \"%s\"</string>
     <string name="note_saved_successfully">Anteckningen \"%s\" har sparats</string>
     <string name="note_exported_successfully">Anteckningen \"%s\" har exporterats</string>
-    <string name="only_export_file_content">Exportera endast det aktuella filinnehållet
-\n(att ändra anteckningen påverkar inte filen)</string>
-    <string name="display_success_message">Visa ett meddelande när en anteckning har sparats</string>
+    <string name="only_export_file_content">Exportera endast det aktuella filinnehållet\n(att ändra anteckningen påverkar inte filen)</string>
+    <string name="display_success_message">Visa en bekräftelse när en anteckning har sparats</string>
     <string name="links_and_emails_clickable">Gör länkar och e-postadresser tryckbara</string>
     <string name="place_cursor_end">Placera markören vid slutet av anteckningen</string>
     <string name="monospaced_font">Använd ett teckensnitt med fast bredd</string>
@@ -67,12 +64,11 @@
     <string name="add_to_the_top">Lägg till överst</string>
     <string name="import_folder">Importera mapp</string>
     <string name="export_notes">Exportera anteckningar</string>
-    <string name="import_notes">Importera</string>
-    <string name="import_notes_pro">Importera (Pro)</string>
+    <string name="import_notes">Importera anteckningar</string>
+    <string name="import_notes_pro">Importera anteckningar (Pro)</string>
     <string name="faq_1_title">Hur ändrar jag färgen på widgetarna\?</string>
     <string name="faq_1_text">Om du bara har 1 aktiv widget kan du antingen återskapa den eller använda knappen i appinställningarna för att anpassa den. Om du har flera aktiva widgetar är knappen i appinställningarna inte tillgänglig. Eftersom appen stöder färganpassning per widget måste du återskapa den widget som du vill anpassa.</string>
-    <string name="widget_config">Tack för att du använder Fossify Notes.
-\nFör fler appar från Fossify, besök fossify.org.</string>
+    <string name="widget_config">Tack för att du använder Fossify Notes.\nFör fler appar från Fossify, besök fossify.org.</string>
     <plurals name="num_checked_items">
         <item quantity="one">%d markerat objekt</item>
         <item quantity="other">%d markerade objekt</item>
