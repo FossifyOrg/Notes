@@ -59,13 +59,18 @@ class TasksFragment : NoteFragment(), TasksActionListener {
     }
 
     private fun loadNoteById(noteId: Long) {
-        NotesHelper(requireActivity()).getNoteWithId(noteId) { storedNote ->
-            if (storedNote != null && activity?.isDestroyed == false) {
+        val hostActivity = activity ?: return
+        if (hostActivity.isFinishing || hostActivity.isDestroyed) {
+            return
+        }
+        NotesHelper(hostActivity).getNoteWithId(noteId) { storedNote ->
+            val currentActivity = activity
+            if (storedNote != null && isAdded && currentActivity != null && !currentActivity.isFinishing && !currentActivity.isDestroyed) {
                 note = storedNote
 
                 try {
                     val taskType = object : TypeToken<List<Task>>() {}.type
-                    tasks = Gson().fromJson<ArrayList<Task>>(storedNote.getNoteStoredValue(requireActivity()), taskType) ?: ArrayList(1)
+                    tasks = Gson().fromJson<ArrayList<Task>>(storedNote.getNoteStoredValue(currentActivity), taskType) ?: ArrayList(1)
                     tasks = tasks.toMutableList() as ArrayList<Task>
                     setupFragment()
                 } catch (e: Exception) {
@@ -76,9 +81,10 @@ class TasksFragment : NoteFragment(), TasksActionListener {
     }
 
     private fun migrateCheckListOnFailure(note: Note) {
+        val currentActivity = activity ?: return
         tasks.clear()
 
-        note.getNoteStoredValue(requireActivity())?.split("\n")?.map { it.trim() }?.filter { it.isNotBlank() }?.forEachIndexed { index, value ->
+        note.getNoteStoredValue(currentActivity)?.split("\n")?.map { it.trim() }?.filter { it.isNotBlank() }?.forEachIndexed { index, value ->
             tasks.add(
                 Task(
                     id = index,
